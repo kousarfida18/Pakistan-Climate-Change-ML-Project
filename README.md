@@ -66,8 +66,6 @@ Total forecast records: 240.
 - Graph files — Climate trends and analysis visualizations.
 - `README.md` — Project documentation.
 
-Note: The dataset is not included in this repository. It should be obtained separately from the ERA5 data source.
-
 ## 9. Tools and Libraries
 - Python
 - Jupyter Notebook
@@ -80,3 +78,17 @@ Note: The dataset is not included in this repository. It should be obtained sepa
 
 ## 10. Conclusion
 This project provides a data-driven analysis of historical climate patterns in four provinces of Pakistan and explores future temperature and rainfall trends using Machine Learning and time-series forecasting techniques.
+
+## Dataset Source and Access
+This project uses the ERA5 Monthly Averaged Data on Single Levels provided by the Copernicus Climate Change Service (C3S).
+
+- **Dataset:** ERA5 Monthly Averaged Data on Single Levels
+- **Study Period:** 1960–2025
+- **Temporal Resolution:** Monthly
+- **Geographical Coverage:** Pakistan (four selected provinces)
+
+**Official Dataset Link:**
+
+https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels-monthly-means
+
+The original dataset is not included in this repository. Users can access and download the required data from the official Copernicus Climate Data Store.
